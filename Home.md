@@ -1,0 +1,3 @@
+Welcome to the admin-crm wiki!
+
+SO i made this CRM system which is very basic and i like it to do that let try this ...
